@@ -1,0 +1,12 @@
+# Core dependencies for barc-ternary-sle
+# Python 3.10 is recommended.
+
+torch==2.3.1
+numpy==2.2.6
+pandas==2.3.0
+scikit-learn==1.7.0
+scipy==1.15.2
+openpyxl==3.1.5
+matplotlib==3.9.2
+joblib==1.5.1
+tqdm==4.67.1

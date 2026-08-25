@@ -1,0 +1,71 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the associated paper."
+type: software
+title: "barc-ternary-sle: Boundary-Anchored Reduced Coordinates for High-Temperature Ternary Solid-Liquid Equilibrium Extrapolation"
+version: "1.0.0"
+date-released: "TODO"                 # TODO: set to the archival date
+url: "TODO"                           # TODO: repository URL
+repository-code: "TODO"               # TODO: repository URL
+license: MIT
+authors:
+  - family-names: "Wang"
+    given-names: "Yuan"
+    affiliation: "Key Laboratory of Salt Lake Chemical Material of Qinghai Province, College of Chemical Engineering, Qinghai University"
+    # orcid: "TODO"
+  - family-names: "Yuan"
+    given-names: "Shuaiying"
+    affiliation: "School of Information Engineering, Ningxia University"
+  - family-names: "Wang"
+    given-names: "Tiancheng"
+    affiliation: "College of Chemical Engineering, Qinghai University"
+  - family-names: "Du"
+    given-names: "Jindi"
+    affiliation: "College of Chemical Engineering, Qinghai University"
+  - family-names: "Chen"
+    given-names: "Qian"
+    affiliation: "College of Chemical Engineering, Qinghai University"
+  - family-names: "Li"
+    given-names: "Song"
+    affiliation: "College of Chemical Engineering, Qinghai University"
+  - family-names: "Zhang"
+    given-names: "Weidong"
+    affiliation: "College of Chemical Engineering, Qinghai University"
+    email: "weidzhang1208@163.com"
+  - family-names: "Liu"
+    given-names: "Dahuan"
+    affiliation: "State Key Laboratory of Organic-Inorganic Composites, Beijing University of Chemical Technology"
+    email: "liudh@mail.buct.edu.cn"
+
+preferred-citation:
+  type: article
+  title: "High-Temperature Ternary Solubility Extrapolation under Data Scarcity: Constraints from Binary Saturation Boundaries and Comparison with Pitzer Modeling"
+  authors:
+    - family-names: "Wang"
+      given-names: "Yuan"
+    - family-names: "Yuan"
+      given-names: "Shuaiying"
+    - family-names: "Wang"
+      given-names: "Tiancheng"
+    - family-names: "Du"
+      given-names: "Jindi"
+    - family-names: "Chen"
+      given-names: "Qian"
+    - family-names: "Li"
+      given-names: "Song"
+    - family-names: "Zhang"
+      given-names: "Weidong"
+    - family-names: "Liu"
+      given-names: "Dahuan"
+  year: 2026
+  journal: "TODO (manuscript under review)"
+  doi: "TODO"
+
+keywords:
+  - solid-liquid equilibrium
+  - solubility isotherm
+  - high-temperature extrapolation
+  - binary saturation boundary
+  - Pitzer ion-interaction model
+  - reduced coordinates
+  - salt-lake brine
+  - data consistency screening
