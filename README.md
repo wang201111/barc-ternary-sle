@@ -94,12 +94,6 @@ barc-ternary-sle/
 │   ├── run_freeze_vs_refit.py           # component-exchange test (Section 3.4)
 │   ├── collect_pitzer_results.py        # assemble the Pitzer result tables
 │   └── check_test_set_identity.py       # assert DNN and Pitzer share the test rows
-├── figures/
-│   ├── make_all.py                      # render every panel
-│   ├── figstyle.py                      # shared style
-│   ├── export_lambda.py                 # export the lambda(T) trajectories
-│   ├── panels/                          # one module per figure
-│   └── data/                            # the exact arrays behind each panel
 ├── data/
 │   ├── README.md                        # source handbooks, column definitions
 │   ├── binary/                          # binary saturation curves (4 salt-water systems)
